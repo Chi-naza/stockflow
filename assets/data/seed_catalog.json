@@ -1,0 +1,102 @@
+{
+  "storeName": "StockFlow Demo Merchant",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "prod-001",
+      "sku": "CF-ESP-250",
+      "name": "Artisan Espresso Beans (250g)",
+      "category": "Beverages",
+      "costPrice": 7.50,
+      "sellingPrice": 14.99,
+      "quantity": 42,
+      "reorderThreshold": 12,
+      "supplier": "Highland Roasters",
+      "imageUrl": "https://cdn.stockflow.example/products/espresso.png"
+    },
+    {
+      "id": "prod-002",
+      "sku": "CF-MAT-100",
+      "name": "Ceremonial Matcha Tin (100g)",
+      "category": "Beverages",
+      "costPrice": 12.00,
+      "sellingPrice": 24.50,
+      "quantity": 7,
+      "reorderThreshold": 10,
+      "supplier": "Kyoto Leaf Co.",
+      "imageUrl": "https://cdn.stockflow.example/products/matcha.png"
+    },
+    {
+      "id": "prod-003",
+      "sku": "BK-SRD-001",
+      "name": "Country Sourdough Loaf",
+      "category": "Bakery",
+      "costPrice": 2.40,
+      "sellingPrice": 6.50,
+      "quantity": 18,
+      "reorderThreshold": 8,
+      "supplier": "Millstone Bakehouse",
+      "imageUrl": null
+    },
+    {
+      "id": "prod-004",
+      "sku": "BK-CRO-004",
+      "name": "Butter Croissant (Box of 4)",
+      "category": "Bakery",
+      "costPrice": 4.20,
+      "sellingPrice": 11.00,
+      "quantity": 4,
+      "reorderThreshold": 6,
+      "supplier": "Millstone Bakehouse",
+      "imageUrl": null
+    },
+    {
+      "id": "prod-005",
+      "sku": "DY-OAT-1L",
+      "name": "Barista Oat Milk (1L)",
+      "category": "Dairy & Alternatives",
+      "costPrice": 1.85,
+      "sellingPrice": 4.25,
+      "quantity": 56,
+      "reorderThreshold": 15,
+      "supplier": "Nordic Grain Foods",
+      "imageUrl": null
+    },
+    {
+      "id": "prod-006",
+      "sku": "PK-CUP-12OZ",
+      "name": "Compostable Kraft Cups 12oz (50pk)",
+      "category": "Packaging",
+      "costPrice": 6.00,
+      "sellingPrice": 13.50,
+      "quantity": 0,
+      "reorderThreshold": 5,
+      "supplier": "EcoPack Supply",
+      "imageUrl": null
+    },
+    {
+      "id": "prod-007",
+      "sku": "EQ-FLT-V60",
+      "name": "Paper Pour-Over Filters (100ct)",
+      "category": "Equipment",
+      "costPrice": 3.10,
+      "sellingPrice": 7.99,
+      "quantity": 29,
+      "reorderThreshold": 10,
+      "supplier": "BrewCraft Gear",
+      "imageUrl": null
+    },
+    {
+      "id": "prod-008",
+      "sku": "SN-GRN-350",
+      "name": "Maple Pecan Granola (350g)",
+      "category": "Pantry",
+      "costPrice": 4.50,
+      "sellingPrice": 9.75,
+      "quantity": 9,
+      "reorderThreshold": 10,
+      "supplier": "Valley Harvest",
+      "imageUrl": null
+    }
+  ]
+}
